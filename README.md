@@ -5,8 +5,6 @@
 
 🚧 **Under active development.** v1.0 coming soon.
 
-Star the repo to follow progress: https://github.com/your-username/ai_companion
-
 ## Planned features
 
 - Drop-in chat widgets (FAB, bottom sheet, full-screen, inline)
