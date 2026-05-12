@@ -1,0 +1,66 @@
+name: Bug report
+description: Report a defect in ai_companion
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to file a bug! Please fill out every field
+        so we can reproduce and fix the issue quickly.
+
+  - type: input
+    id: package_version
+    attributes:
+      label: ai_companion version
+      description: The version from your `pubspec.yaml` (or `pubspec.lock`).
+      placeholder: "0.1.0"
+    validations:
+      required: true
+
+  - type: textarea
+    id: flutter_version
+    attributes:
+      label: Flutter version
+      description: Paste the full output of `flutter --version`.
+      render: shell
+    validations:
+      required: true
+
+  - type: dropdown
+    id: provider
+    attributes:
+      label: AI provider involved
+      description: Which provider was active when the bug occurred?
+      options:
+        - OpenAI
+        - Anthropic
+        - Google
+        - Other
+        - N/A
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: |
+        Steps and/or a minimal code snippet that reproduces the bug. A link to
+        a runnable repo is best.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Include stack traces and logs if available.
+    validations:
+      required: true
