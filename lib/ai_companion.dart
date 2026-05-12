@@ -1,2 +1,5 @@
-/// Placeholder. Will be replaced in v0.1.0.
-const String version = '0.0.1';
+/// AI companion for Flutter apps. Drop-in chat, type-safe actions,
+/// multi-provider support, and zero-config backend deploy.
+library;
+
+// Public exports go here.
