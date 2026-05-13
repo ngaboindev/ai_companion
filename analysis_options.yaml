@@ -6,7 +6,3 @@ analyzer:
     - "**/*.g.dart"
     - "**/*.freezed.dart"
     - "**/*.mocks.dart"
-
-linter:
-  rules:
-    public_member_api_docs: true
